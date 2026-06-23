@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "User",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "maximum": 9999 },
+    "name": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "role": { "type": "string", "enum": ["admin", "user", "guest"] },
+    "active": { "type": "boolean" },
+    "created": { "type": "string", "format": "date-time" },
+    "tags": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 4 },
+    "nickname": { "type": "string" }
+  },
+  "required": ["id", "name", "email", "role", "active", "created", "tags"]
+}

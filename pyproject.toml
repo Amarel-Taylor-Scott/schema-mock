@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schema-mock"
+version = "0.1.0"
+description = "Generate synthetic data that conforms to a JSON Schema — deterministic and seeded. The inverse of schema inference. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott", email = "amarel.taylor.s@gmail.com" }]
+keywords = ["json-schema", "mock", "fixtures", "test-data", "fake-data", "synthetic", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/schema-mock"
+Repository = "https://github.com/Amarel-Taylor-Scott/schema-mock"
+Issues = "https://github.com/Amarel-Taylor-Scott/schema-mock/issues"
+
+[project.scripts]
+schema-mock = "schema_mock.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["schema_mock"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
