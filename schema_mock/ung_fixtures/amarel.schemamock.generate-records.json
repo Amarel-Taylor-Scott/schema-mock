@@ -1,0 +1,193 @@
+[
+  {
+    "inputs": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string",
+            "format": "email"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "admin",
+              "member",
+              "guest"
+            ]
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "maxItems": 3
+          },
+          "nickname": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "email",
+          "role",
+          "active",
+          "tags"
+        ]
+      }
+    },
+    "parameters": {
+      "count": 2,
+      "seed": 11
+    },
+    "expect": {
+      "records": [
+        {
+          "id": 464,
+          "name": "ripple",
+          "email": "onyx@demo.io",
+          "role": "guest",
+          "active": true,
+          "tags": [
+            "quartz"
+          ],
+          "nickname": "petal"
+        },
+        {
+          "id": 645,
+          "name": "tundra",
+          "email": "flint@example.com",
+          "role": "member",
+          "active": false,
+          "tags": [
+            "comet"
+          ],
+          "nickname": "ripple"
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string",
+            "format": "email"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "admin",
+              "member",
+              "guest"
+            ]
+          },
+          "active": {
+            "type": "boolean"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "maxItems": 3
+          },
+          "nickname": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "email",
+          "role",
+          "active",
+          "tags"
+        ]
+      }
+    },
+    "parameters": {
+      "count": 1,
+      "seed": 7,
+      "optionals": "none"
+    },
+    "expect": {
+      "records": [
+        {
+          "id": 332,
+          "name": "ember",
+          "email": "maple@example.com",
+          "role": "admin",
+          "active": true,
+          "tags": [
+            "summit",
+            "bravo"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "n": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "kind": {
+            "const": "point"
+          }
+        },
+        "required": [
+          "n",
+          "kind"
+        ]
+      }
+    },
+    "parameters": {
+      "count": 3,
+      "seed": 5
+    },
+    "expect": {
+      "records": [
+        {
+          "n": 6.229,
+          "kind": "point"
+        },
+        {
+          "n": 7.4179,
+          "kind": "point"
+        },
+        {
+          "n": 7.9519,
+          "kind": "point"
+        }
+      ]
+    }
+  }
+]
