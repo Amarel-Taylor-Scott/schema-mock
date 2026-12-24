@@ -1,0 +1,34 @@
+# schema-mock
+
+> Generate synthetic data that conforms to a JSON Schema: deterministic, seeded, pure stdlib. The inverse of schema-infer. Generate synthetic data that conforms to a JSON Schema, deterministic, seeded, and dependency-free.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/README.md#why): Test fixtures without hand-writing JSON. Point it at the schema your code already validates against and get conforming objects; Pairs with schema-infer.
+- [Install](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/README.md#install): (Or copy the schema_mock/ package, no dependencies.)
+- [Supported schema keywords](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/README.md#supported-schema-keywords): type (string or list, null unions avoid the always-null degenerate case), properties, required, items, enum, const, anyOf, format (date-time/date/email/uri), minimum/maximum,
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/README.md#notes--limits): This is a subset generator: it covers the keywords above, which is enough for the schemas schema-infer emits and most hand-written ones; Strings come from a small fixed word pool
+
+## Parts
+
+- [schema_mock/__init__.py](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/schema_mock/__init__.py): schema-mock, generate synthetic data that conforms to a JSON Schema (pure stdlib). File schema_mock/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/schema_mock/cli.py): schema-mock CLI, generate fake data from a JSON Schema. File schema_mock/cli.py.
+- [generate.py](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/schema_mock/generate.py): Generate synthetic data that conforms to a JSON Schema (subset of draft 2020-12). File schema_mock/generate.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/schema_mock/ung_nodes.py): UNG node adapters for schema-mock, seeded mock records from a JSON Schema. File schema_mock/ung_nodes.py.
+
+## Data and settings
+
+- [user.schema.json](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/examples/user.schema.json): Data file examples/user.schema.json of schema-mock. Fields: $schema, title, type, properties, required.
+
+## Related
+
+- [schema-infer](https://github.com/Amarel-Taylor-Scott/schema-infer)
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/schema-mock/blob/main/graph/connections.jsonl): what belongs to what
